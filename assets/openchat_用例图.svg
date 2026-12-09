@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1206" height="1172" viewBox="389 12 1206 1172">
+<rect x="389" y="12" width="1206" height="1172" fill="#FFFFFF"/>
+<g font-family="Microsoft YaHei, PingFang SC, Helvetica, Arial, sans-serif">
+<rect x="658.0" y="60.0" width="607.0" height="1076.0" fill="#7ACFF5" stroke="#000000" stroke-width="1.2"/>
+<text x="961.5" y="77.6" font-size="14.3" text-anchor="middle" fill="#000000">OpenChat内部沟通系统（系统边界）</text>
+<line x1="540.0" y1="151.6" x2="838.0" y2="152.5" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="1415.2" y1="291.9" x2="1083.5" y2="154.8" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="1415.4" y1="354.2" x2="1088.7" y2="609.8" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="1444.0" y1="700.2" x2="1090.0" y2="698.5" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="1444.3" y1="903.7" x2="1089.2" y2="701.5" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="1444.1" y1="914.7" x2="1089.6" y2="787.5" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="547.6" y1="457.1" x2="839.1" y2="250.0" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="547.8" y1="470.1" x2="838.5" y2="342.9" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="548.0" y1="483.1" x2="838.1" y2="435.5" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="548.0" y1="496.2" x2="838.0" y2="527.8" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="547.4" y1="541.5" x2="845.9" y2="860.1" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="542.3" y1="545.6" x2="846.3" y2="937.8" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="531.5" y1="545.7" x2="847.0" y2="1093.3" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="517.1" y1="884.2" x2="841.3" y2="251.8" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="521.7" y1="884.3" x2="840.9" y2="345.7" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="528.0" y1="884.4" x2="840.6" y2="439.4" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="539.5" y1="894.9" x2="845.6" y2="617.5" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="540.0" y1="930.8" x2="844.1" y2="865.8" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<line x1="540.0" y1="953.4" x2="844.1" y2="1019.2" stroke="#000000" stroke-width="1" stroke-linecap="round"/>
+<circle cx="487.5" cy="109.7" r="14.7" fill="#7ACFF5" stroke="#000000" stroke-width="1.2"/>
+<path d="M 487.5 124.4 L 487.5 166.2" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 445.1 140.2 L 529.9 140.2" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 487.5 166.2 L 457.2 208.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 487.5 166.2 L 517.8 208.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<text x="487.5" y="223.0" font-size="14.3" text-anchor="middle" fill="#000000">新员工</text>
+<circle cx="487.5" cy="900.6" r="14.6" fill="#7ACFF5" stroke="#000000" stroke-width="1.2"/>
+<path d="M 487.5 915.1 L 487.5 956.6" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 445.1 930.8 L 529.9 930.8" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 487.5 956.6 L 457.2 998.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 487.5 956.6 L 517.8 998.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<text x="487.5" y="1013.0" font-size="14.3" text-anchor="middle" fill="#000000">沟通接收方</text>
+<circle cx="500.0" cy="451.8" r="13.8" fill="#7ACFF5" stroke="#000000" stroke-width="1.2"/>
+<path d="M 500.0 465.6 L 500.0 504.8" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 461.4 480.4 L 538.6 480.4" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 500.0 504.8 L 472.4 544.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 500.0 504.8 L 527.6 544.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<text x="500.0" y="559.0" font-size="14.3" text-anchor="middle" fill="#000000">沟通发起方</text>
+<circle cx="1496.5" cy="658.7" r="14.7" fill="#7ACFF5" stroke="#000000" stroke-width="1.2"/>
+<path d="M 1496.5 673.4 L 1496.5 715.2" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 1454.1 689.2 L 1538.9 689.2" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 1496.5 715.2 L 1466.2 757.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 1496.5 715.2 L 1526.8 757.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1496.5" y="772.0" font-size="14.3" text-anchor="middle" fill="#000000">计划任务</text>
+<circle cx="1467.5" cy="271.7" r="14.7" fill="#7ACFF5" stroke="#000000" stroke-width="1.2"/>
+<path d="M 1467.5 286.4 L 1467.5 328.2" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 1425.1 302.2 L 1509.9 302.2" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 1467.5 328.2 L 1437.2 370.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 1467.5 328.2 L 1497.8 370.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1467.5" y="385.0" font-size="14.3" text-anchor="middle" fill="#000000">账号管理员</text>
+<circle cx="1496.5" cy="891.7" r="14.7" fill="#7ACFF5" stroke="#000000" stroke-width="1.2"/>
+<path d="M 1496.5 906.4 L 1496.5 948.2" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 1454.1 922.2 L 1538.9 922.2" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 1496.5 948.2 L 1466.2 990.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M 1496.5 948.2 L 1526.8 990.0" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1496.5" y="1005.0" font-size="14.3" text-anchor="middle" fill="#000000">系统维护者</text>
+<ellipse cx="961.0" cy="152.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="961.0" y="157.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-01 办理入职开通</text>
+<ellipse cx="961.0" cy="246.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="961.0" y="251.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-02 与同事建立联系</text>
+<ellipse cx="961.0" cy="340.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="961.0" y="345.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-03 与同事一对一沟通</text>
+<ellipse cx="961.0" cy="434.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="961.0" y="439.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-04 创建群组</text>
+<ellipse cx="967.0" cy="613.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="967.0" y="618.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-06 办理离职交接</text>
+<ellipse cx="961.0" cy="528.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="961.0" y="533.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-05 出具沟通记录</text>
+<ellipse cx="967.0" cy="785.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="967.0" y="790.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-08 恢复数据</text>
+<ellipse cx="967.0" cy="698.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="967.0" y="703.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-07 备份数据</text>
+<ellipse cx="967.0" cy="864.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="967.0" y="869.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-09 在群组中沟通</text>
+<ellipse cx="967.0" cy="942.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="967.0" y="947.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-10 登记交接</text>
+<ellipse cx="967.0" cy="1098.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="967.0" y="1103.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-12 撤回交接</text>
+<ellipse cx="967.0" cy="1020.5" rx="117.0" ry="30.5" fill="#7ACFF5" stroke="#000000" stroke-width="1.1"/>
+<text x="967.0" y="1025.5" font-size="14.3" text-anchor="middle" fill="#000000">UC-11 确认交接</text>
+</g></svg>
