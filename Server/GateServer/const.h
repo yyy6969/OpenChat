@@ -19,5 +19,5 @@ using tcp = boost::asio::ip::tcp;       // from <boost/asio/ip/tcp.hpp>
 enum ErrorCodes {
     Success = 0,
     Error_Json = 1001,
-    RPCFailed = 1002,
+    // 1002 留空不复用
 };

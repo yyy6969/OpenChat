@@ -37,5 +37,5 @@ CREATE TABLE IF NOT EXISTS invite_code (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 INSERT INTO `user` (emp_no, name, dept, password_hash, role, status)
-VALUES ('admin', '系统管理员', '行政', '<REPLACE_WITH_PWDTOOL_OUTPUT>', 1, 1)
+VALUES ('admin', '系统管理员', '行政', 'pbkdf2_sha256$100000$j5rL6oGr/aHDfVfMnghDjg==$HEvG08VP7GosF4q2tWs0ReVFzyQRr+/3LEq4qsDqzFc=', 1, 1)
 ON DUPLICATE KEY UPDATE emp_no = emp_no;

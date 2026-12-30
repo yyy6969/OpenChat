@@ -23,15 +23,78 @@ target_sources(GateServer
         Singleton.h
         logicsystem.h logicsystem.cpp
         ConfigMgr.h ConfigMgr.cpp
-        VerifyClient.h VerifyClient.cpp
+        crypto.h crypto.cpp
+        mysqlpool.h mysqlpool.cpp
         asioiocontextpool.h asioiocontextpool.cpp
-        httpconpool.h httpconpool.cpp
 )
 
 # Boost (asio / beast 为 header-only)
 find_package(Boost REQUIRED)
 # jsoncpp 提供 Json::Value / Json::CharReaderBuilder 的实现，需要链接
-target_link_libraries(GateServer PRIVATE Boost::boost jsoncpp)
+# OpenSSL 提供 PBKDF2、HMAC、随机数等密码学基础能力
+find_package(OpenSSL REQUIRED)
+
+# MySQL/MariaDB 头文件与客户端库探测：
+# 优先用 mysql_config/mariadb_config，同时兼容本机 MariaDB（-lmariadb）和 MySQL（-lmysqlclient）。
+find_program(MYSQL_CONFIG_EXECUTABLE NAMES mysql_config mariadb_config)
+if(NOT MYSQL_CONFIG_EXECUTABLE)
+    message(FATAL_ERROR "mysql_config/mariadb_config not found; install libmariadb-dev or libmysqlclient-dev")
+endif()
+
+execute_process(
+    COMMAND ${MYSQL_CONFIG_EXECUTABLE} --include
+    OUTPUT_VARIABLE MYSQL_CFLAGS
+    OUTPUT_STRIP_TRAILING_WHITESPACE
+    RESULT_VARIABLE MYSQL_CFLAGS_RESULT
+)
+execute_process(
+    COMMAND ${MYSQL_CONFIG_EXECUTABLE} --libs
+    OUTPUT_VARIABLE MYSQL_LIBS
+    OUTPUT_STRIP_TRAILING_WHITESPACE
+    RESULT_VARIABLE MYSQL_LIBS_RESULT
+)
+if(NOT MYSQL_CFLAGS_RESULT EQUAL 0 OR NOT MYSQL_LIBS_RESULT EQUAL 0)
+    message(FATAL_ERROR "failed to query MySQL/MariaDB flags from ${MYSQL_CONFIG_EXECUTABLE}")
+endif()
+
+set(MYSQL_INCLUDE_DIRS "")
+set(MYSQL_LIBRARY_DIRS "")
+set(MYSQL_LIBRARIES "")
+
+separate_arguments(MYSQL_CFLAGS_LIST UNIX_COMMAND "${MYSQL_CFLAGS}")
+foreach(flag IN LISTS MYSQL_CFLAGS_LIST)
+    if(flag MATCHES "^-I(.+)$")
+        list(APPEND MYSQL_INCLUDE_DIRS "${CMAKE_MATCH_1}")
+    endif()
+endforeach()
+
+separate_arguments(MYSQL_LIBS_LIST UNIX_COMMAND "${MYSQL_LIBS}")
+foreach(flag IN LISTS MYSQL_LIBS_LIST)
+    if(flag MATCHES "^-L(.+)$")
+        list(APPEND MYSQL_LIBRARY_DIRS "${CMAKE_MATCH_1}")
+    elseif(flag MATCHES "^-l(.+)$")
+        list(APPEND MYSQL_LIBRARIES "${CMAKE_MATCH_1}")
+    endif()
+endforeach()
+
+if(NOT MYSQL_INCLUDE_DIRS OR NOT MYSQL_LIBRARIES)
+    message(FATAL_ERROR "could not determine MySQL/MariaDB include dirs or libraries")
+endif()
+
+target_include_directories(GateServer PRIVATE ${MYSQL_INCLUDE_DIRS})
+if(MYSQL_LIBRARY_DIRS)
+    target_link_directories(GateServer PRIVATE ${MYSQL_LIBRARY_DIRS})
+endif()
+target_link_libraries(GateServer PRIVATE Boost::boost jsoncpp OpenSSL::Crypto ${MYSQL_LIBRARIES})
+
+# 独立的密码哈希命令行工具，用于生成初始管理员密码哈希
+add_executable(pwdtool
+    pwdtool.cpp
+    crypto.cpp
+    ConfigMgr.cpp
+)
+target_compile_features(pwdtool PRIVATE cxx_std_23)
+target_link_libraries(pwdtool PRIVATE Boost::boost jsoncpp OpenSSL::Crypto)
 
 add_custom_command(TARGET GateServer POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_if_different

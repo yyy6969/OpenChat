@@ -6,6 +6,7 @@
 #include <stdexcept>
 #include "cserver.h"
 #include "ConfigMgr.h"
+#include "mysqlpool.h"
 int main()
 {
     try {
@@ -26,6 +27,11 @@ int main()
             throw std::runtime_error("GateServer.Port is invalid in config.ini");
         }
         unsigned short port = static_cast<unsigned short>(port_value);
+
+        // 启动自检：在开始监听前把 MySQL 连接池建好，配置/连接失败直接抛异常退出。
+        MySqlPool::Inst();
+        std::cout << "MySQL connection pool initialized" << std::endl;
+
         net::io_context ioc{1};
         boost::asio::signal_set signals(ioc, SIGINT, SIGTERM);
         signals.async_wait([&ioc](const boost::system::error_code error, int signal_numbers) {
